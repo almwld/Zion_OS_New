@@ -132,7 +132,7 @@ jobs:
           name: zion-os-release-aab
           path: build/app/outputs/bundle/release/app-release.aab
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
 
       - name: Verify APK outputs and signatures
         shell: bash
@@ -154,7 +154,7 @@ jobs:
           name: zion-os-arm64-v8a
           path: build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
 
       - name: Upload armeabi-v7a
         uses: actions/upload-artifact@v4
@@ -162,7 +162,7 @@ jobs:
           name: zion-os-armeabi-v7a
           path: build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
 
       - name: Upload x86_64
         uses: actions/upload-artifact@v4
@@ -170,7 +170,7 @@ jobs:
           name: zion-os-x86_64
           path: build/app/outputs/flutter-apk/app-x86_64-release.apk
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 90
 
       - name: Appetize cloud test
         id: appetize
